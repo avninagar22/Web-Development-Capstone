@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hearth &amp; Harvest — Artisanal Neighborhood Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Hearth and Harvest Home">
+        <span class="logo-mark" aria-hidden="true">❖</span>
+        <span>Hearth &amp; Harvest</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#cuisines">Cuisines</a></li>
+          <li><a href="#kitchens">Kitchens</a></li>
+          <li><a href="#tasting-menu">Tasting Menu</a></li>
+          <li><a href="#catering">Group Orders</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#catering" class="btn btn-ghost">Sign In</a>
+        <a href="#tasting-menu" class="btn btn-accent">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Asymmetric Editorial Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <span class="eyebrow">Small-Batch Kitchens · Under 35 Mins</span>
+          <h1 id="hero-heading">Real neighborhood cooking, brought straight to your table.</h1>
+          <p class="hero-lead">
+            Skip generic chains. Discover wood-fired flatbreads, slow-simmered broths, and hand-rolled noodles crafted fresh by independent local chefs.
+          </p>
+
+          <form class="address-box" aria-label="Check delivery availability by street address">
+            <label for="street-address" class="sr-only">Enter street address or pin code</label>
+            <input id="street-address" type="text" placeholder="Enter your street or pin code..." required />
+            <label for="meal-window" class="sr-only">Delivery time</label>
+            <select id="meal-window">
+              <option value="asap">Deliver ASAP</option>
+              <option value="lunch">Lunch Window</option>
+              <option value="dinner">Dinner Window</option>
+            </select>
+            <button type="submit" class="btn btn-accent">Explore Kitchens</button>
+          </form>
+
+          <ul class="hero-stats" aria-label="Platform highlights">
+            <li><strong>140+</strong><span>Independent kitchens</span></li>
+            <li><strong>28 min</strong><span>Average drop-off</span></li>
+            <li><strong>4.9 ★</strong><span>Verified diner score</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-card-main">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80"
+              alt="Overhead spread of roasted vegetables, grilled flatbread, herbs, and dipping sauces"
+            />
+            <figcaption>Tonight's Featured Spread · <strong>Charred Herb Flatbread &amp; Mezze</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Delivery Works Strip -->
+    <section id="how-it-works" class="section strip-section" aria-labelledby="steps-heading">
+      <div class="container">
+        <h2 id="steps-heading" class="sr-only">How Delivery Works</h2>
+        <ol class="steps-grid">
+          <li class="step-item">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Pick a Local Kitchen</h3>
+              <p>Filter by craving, spice level, or dietary needs.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Cooked to Order</h3>
+              <p>Chefs start prepping only after your ticket lands.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Thermal Courier Drop</h3>
+              <p>Packed in breathable kraft &amp; foil to stay crisp.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Cuisine Moods -->
+    <section id="cuisines" class="section" aria-labelledby="cuisines-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="cuisines-heading" class="section-title">Craving by Mood</h2>
+          <p class="section-sub">Curated culinary lanes tailored to how you're eating tonight.</p>
+        </div>
+
+        <ul class="mood-grid">
+          <li class="mood-tile"><a href="#tasting-menu"><span class="mood-icon" aria-hidden="true">🔥</span><strong>Wood &amp; Smoke</strong><span>Charred meats &amp; flatbreads</span></a></li>
+          <li class="mood-tile"><a href="#tasting-menu"><span class="mood-icon" aria-hidden="true">🌿</span><strong>Plant-Forward</strong><span>Vibrant bowls &amp; mezze</span></a></li>
+          <li class="mood-tile"><a href="#tasting-menu"><span class="mood-icon" aria-hidden="true">🍲</span><strong>Warm Broths</strong><span>Ramen, pho &amp; slow curries</span></a></li>
+          <li class="mood-tile"><a href="#tasting-menu"><span class="mood-icon" aria-hidden="true">🥟</span><strong>Street &amp; Dim Sum</strong><span>Dumplings, tacos &amp; baos</span></a></li>
+          <li class="mood-tile"><a href="#tasting-menu"><span class="mood-icon" aria-hidden="true">🍰</span><strong>Late-Night Sweet</strong><span>Tarts, churros &amp; gelato</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Partner Kitchens -->
+    <section id="kitchens" class="section section-tinted" aria-labelledby="kitchens-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="kitchens-heading" class="section-title">Spotlight Kitchens</h2>
+          <p class="section-sub">Handpicked local spots known for consistency and ingredient quality.</p>
+        </div>
+
+        <div class="kitchens-grid">
+          <article class="kitchen-card">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+              alt="Warm ambient dining space at Ember & Olive kitchen"
+            />
+            <div class="kitchen-body">
+              <div class="kitchen-top">
+                <h3>Ember &amp; Olive</h3>
+                <span class="rating-pill">★ 4.9</span>
+              </div>
+              <p class="kitchen-meta">Mediterranean · 20–30 min · $2.49 delivery</p>
+              <p class="kitchen-note">Famous for blistered sourdough pitas, whipped feta, and lamb kofta.</p>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <img
+              src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80"
+              alt="Steaming bowl of handmade noodles with scallions and chili oil"
+            />
+            <div class="kitchen-body">
+              <div class="kitchen-top">
+                <h3>Kuro Noodle Bar</h3>
+                <span class="rating-pill">★ 4.8</span>
+              </div>
+              <p class="kitchen-meta">Japanese &amp; Ramen · 25–35 min · Free delivery $25+</p>
+              <p class="kitchen-note">18-hour tare broths, springy house noodles, and crispy gyoza.</p>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <img
+              src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80"
+              alt="Freshly assembled street tacos with lime wedges and salsa"
+            />
+            <div class="kitchen-body">
+              <div class="kitchen-top">
+                <h3>Casa Maíz</h3>
+                <span class="rating-pill">★ 4.9</span>
+              </div>
+              <p class="kitchen-meta">Oaxacan &amp; Tacos · 15–25 min · $1.99 delivery</p>
+              <p class="kitchen-note">Heirloom blue-corn tortillas pressed daily with slow-braised fillings.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tasting Menu & Sidebar Filters -->
+    <section id="tasting-menu" class="section" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="menu-heading" class="section-title">Popular Dishes Tonight</h2>
+          <p class="section-sub">Refine dishes by dietary preference, prep speed, or price tier.</p>
+        </div>
+
+        <div class="menu-layout">
+          <aside class="filter-sidebar" aria-label="Dish filters">
+            <h3>Filter Dishes</h3>
+
+            <fieldset class="filter-block">
+              <legend>Dietary</legend>
+              <label><input type="checkbox" name="diet" value="veg" /> Vegetarian</label>
+              <label><input type="checkbox" name="diet" value="vegan" /> Vegan</label>
+              <label><input type="checkbox" name="diet" value="gf" /> Gluten-Free Option</label>
+            </fieldset>
+
+            <fieldset class="filter-block">
+              <legend>Delivery Speed</legend>
+              <label><input type="radio" name="speed" value="any" checked /> Any time</label>
+              <label><input type="radio" name="speed" value="fast" /> Under 25 mins</label>
+            </fieldset>
+
+            <div class="filter-block">
+              <label for="max-price">Max Price</label>
+              <select id="max-price">
+                <option value="any">Any Price</option>
+                <option value="12">Under $12</option>
+                <option value="18">Under $18</option>
+                <option value="25">Under $25</option>
+              </select>
+            </div>
+          </aside>
+
+          <div class="dishes-grid">
+            <article class="dish-card">
+              <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+                alt="Artisanal pizza topped with fresh mozzarella, cherry tomatoes, and basil"
+              />
+              <div class="dish-body">
+                <span class="dish-badge">Ember &amp; Olive</span>
+                <h3>Heirloom Tomato &amp; Burrata Pie</h3>
+                <p>Charred crust, creamy burrata, roasted tomatoes, and wild oregano.</p>
+                <div class="dish-bottom">
+                  <span class="dish-price">$16.50</span>
+                  <a href="#catering" class="btn btn-sm btn-accent">Add Dish</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <img
+                src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80"
+                alt="Rich ramen bowl with soft-boiled egg, mushrooms, and greens"
+              />
+              <div class="dish-body">
+                <span class="dish-badge">Kuro Noodle Bar</span>
+                <h3>Smoked Mushroom Shoyu Ramen</h3>
+                <p>Umami soy broth, shiitake, marinated jammy egg, and scallion oil.</p>
+                <div class="dish-bottom">
+                  <span class="dish-price">$15.00</span>
+                  <a href="#catering" class="btn btn-sm btn-accent">Add Dish</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <img
+                src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80"
+                alt="Three corn tortillas filled with braised beef, cilantro, and onions"
+              />
+              <div class="dish-body">
+                <span class="dish-badge">Casa Maíz</span>
+                <h3>Birria Corn Tacos (3 pcs)</h3>
+                <p>Slow-simmered spiced beef, pickled red onion, cilantro, and consommé dip.</p>
+                <div class="dish-bottom">
+                  <span class="dish-price">$13.75</span>
+                  <a href="#catering" class="btn btn-sm btn-accent">Add Dish</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perk Banner & Diner Stories -->
+    <section class="section section-tinted" aria-labelledby="stories-heading">
+      <div class="container">
+        <div class="perk-banner">
+          <div>
+            <span class="perk-tag">Harvest Pass</span>
+            <h2>Free delivery on orders $20+ &amp; chef perk drops every Thursday.</h2>
+          </div>
+          <a href="#catering" class="btn btn-accent">Claim First-Order 25% Off</a>
+        </div>
+
+        <h2 id="stories-heading" class="section-title stories-title">Words from Regulars</h2>
+        <div class="stories-grid">
+          <article class="story-card">
+            <p>"The packaging actually keeps fries and flatbreads crisp by the time they arrive. Easily my go-to dinner spot."</p>
+            <h3>Nadia K.</h3>
+            <span>Downtown · 18 orders</span>
+          </article>
+          <article class="story-card">
+            <p>"Love discovering smaller neighborhood kitchens I wouldn't have found otherwise. Portion sizes are generous."</p>
+            <h3>Trevor H.</h3>
+            <span>West End · 11 orders</span>
+          </article>
+          <article class="story-card">
+            <p>"Ordered birria tacos and ramen for a movie night—everything arrived warm, labeled clearly, and right on schedule."</p>
+            <h3>Priyanka R.</h3>
+            <span>Midtown · 24 orders</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Group & Catering Inquiry Form -->
+    <section id="catering" class="section" aria-labelledby="catering-heading">
+      <div class="container catering-layout">
+        <div class="catering-info">
+          <h2 id="catering-heading" class="section-title">Office Lunches &amp; Group Drops</h2>
+          <p>
+            Feeding a team, studio shoot, or dinner party? Tell us your headcount, drop-off window, and preferred cuisines and we'll put together a custom menu bundle.
+          </p>
+          <ul class="catering-perks">
+            <li>✓ Individually labeled meals for easy sharing</li>
+            <li>✓ Vegetarian, vegan, and allergen-friendly trays</li>
+            <li>✓ Scheduled delivery up to 14 days ahead</li>
+          </ul>
+        </div>
+
+        <form class="catering-form" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="host-name">Your Name</label>
+              <input id="host-name" name="name" type="text" placeholder="Alex Rivera" required />
+            </div>
+            <div class="field">
+              <label for="host-email">Email</label>
+              <input id="host-email" name="email" type="email" placeholder="alex@studio.example" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="guest-count">Estimated Guests</label>
+              <input id="guest-count" name="guests" type="number" min="5" placeholder="15" required />
+            </div>
+            <div class="field">
+              <label for="drop-date">Preferred Date</label>
+              <input id="drop-date" name="date" type="date" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="catering-notes">Cuisine Preferences &amp; Notes</label>
+            <textarea id="catering-notes" name="notes" rows="3" placeholder="Med bowls, tacos, 3 vegan meals, delivery near Oak St..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-accent">Request Custom Quote</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#" class="logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">❖</span>
+          <span>Hearth &amp; Harvest</span>
+        </a>
+        <p>Independent kitchens, thoughtful packaging, reliable local delivery.</p>
+        <p><a href="mailto:care@hearthandharvest.example">care@hearthandharvest.example</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigate</h3>
+        <ul>
+          <li><a href="#cuisines">Craving by Mood</a></li>
+          <li><a href="#kitchens">Spotlight Kitchens</a></li>
+          <li><a href="#tasting-menu">Popular Dishes</a></li>
+          <li><a href="#catering">Group Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-base">
+      <p>&copy; 2026 Hearth &amp; Harvest. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
